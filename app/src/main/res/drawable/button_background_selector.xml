@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 按下状态 -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <!-- 这里使用略深的紫色 -->
+            <solid android:color="#800080" /> <!-- 深紫色 -->
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <!-- 正常状态 -->
+    <item>
+        <shape android:shape="rectangle">
+            <!-- 原来的颜色替换为浅紫色 -->
+            <solid android:color="#B00080" /> <!-- 浅紫色 -->
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+</selector>

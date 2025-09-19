@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- 顶部图片区域 -->
+    <LinearLayout
+        android:id="@+id/iv_exam_paper"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#F5F5F5"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="试卷图片区域"
+            android:textSize="18sp"
+            android:textColor="#999999" />
+    </LinearLayout>
+
+    <!-- 学生信息边框 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/border_student_info"
+        android:orientation="horizontal">
+
+        <!-- 班级 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="班级"
+                android:textSize="14sp"
+                android:textColor="#666"
+                android:gravity="center" />
+
+            <EditText
+                android:id="@+id/tv_class"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:layout_marginTop="4dp"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- 学号 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="学号"
+                android:textSize="14sp"
+                android:textColor="#666"
+                android:gravity="center" />
+
+            <EditText
+                android:id="@+id/tv_student_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:layout_marginTop="4dp"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <!-- 姓名 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="姓名"
+                android:textSize="14sp"
+                android:textColor="#666"
+                android:gravity="center" />
+
+            <EditText
+                android:id="@+id/tv_student_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:layout_marginTop="4dp"
+                android:inputType="text" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 分数统计表格 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="#E0E0E0"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="题号"
+                    android:textSize="16sp"
+                    android:textColor="#333"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="得分"
+                    android:textSize="16sp"
+                    android:textColor="#333"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- 小题得分容器 -->
+            <LinearLayout
+                android:id="@+id/ll_score_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- 总分 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="#FFF3E0"
+                android:gravity="center_vertical"
+                android:layout_marginTop="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="总分"
+                    android:textSize="16sp"
+                    android:textColor="#333"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_total_score"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text=""
+                    android:textSize="16sp"
+                    android:textColor="#FF5722"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 识别试卷按钮 -->
+    <Button
+        android:id="@+id/btnOcrRecognize"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:text="识别试卷"
+        android:textColor="@android:color/white"
+        android:background="@drawable/btn_blue_rounded"
+        android:textSize="16sp" />
+
+    <!-- 底部按钮 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_prev"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="上一份"
+            android:textColor="#fff"
+            android:textSize="16sp"
+            android:background="@drawable/btn_blue_rounded"
+            android:layout_marginRight="8dp" />
+
+        <Button
+            android:id="@+id/btn_confirm"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="确认"
+            android:textColor="#fff"
+            android:textSize="16sp"
+            android:background="@drawable/btn_blue_rounded" />
+
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="下一份"
+            android:textColor="#fff"
+            android:textSize="16sp"
+            android:background="@drawable/btn_red_rounded"
+            android:layout_marginLeft="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

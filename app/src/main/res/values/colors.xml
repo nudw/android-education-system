@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="textPrimary">#333333</color>
+    <color name="textSecondary">#666666</color>
+    <color name="textHint">#999999</color>
+
+    <color name="divider">#E5E5E5</color>
+    <color name="background">#F5F5F5</color>
+
+    <!-- 管理员界面专用颜色 -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="tab_selected_color">#2196F3</color>
+    <color name="tab_normal_color">#999999</color>
+    <color name="background_gray">#F5F5F5</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="card_background">#FFFFFF</color>
+    <!-- 项目主题主色（紫色），可根据喜好修改 -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+
+    <!-- 选中态高亮色可以单独设置 -->
+    <color name="tab_selected">#6200EE</color>
+    <!-- 未选中状态 -->
+    <color name="tab_unselected">#999999</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="red_500">#E53935</color>
+    <!-- 背景颜色（浅色模式） -->
+    <color name="background_light">#F5F5F5</color>
+
+
+
+    <!-- 分数段对应的进度条颜色 -->
+    <color name="section_color_1">#F44336</color> <!-- 红色 -->
+    <color name="section_color_2">#FFC107</color> <!-- 黄色 -->
+    <color name="section_color_3">#2196F3</color> <!-- 蓝色 -->
+    <color name="section_color_4">#4CAF50</color> <!-- 绿色 -->
+
+</resources>

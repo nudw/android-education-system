@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 班级列表 -->
+    <string-array name="class_list">
+        <item>计算机科学与技术1班</item>
+        <item>计算机科学与技术2班</item>
+        <item>软件工程1班</item>
+        <item>软件工程2班</item>
+        <item>网络工程1班</item>
+        <item>网络工程2班</item>
+    </string-array>
+</resources>

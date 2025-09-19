@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 按下状态 -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" /> <!-- 圆角 -->
+            <solid android:color="#6A1B9A" /> <!-- 按下时颜色（比正常深） -->
+        </shape>
+    </item>
+
+    <!-- 默认状态 -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <solid android:color="#9C27B0" /> <!-- 默认紫色 -->
+        </shape>
+    </item>
+
+</selector>

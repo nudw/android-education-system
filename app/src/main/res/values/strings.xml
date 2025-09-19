@@ -1,0 +1,14 @@
+<resources>
+    <string name="user_management">用户管理</string>
+    <string name="admin">管理员</string>
+    <string name="identity_verification">身份认证管理</string>
+    <string name="name_management">姓名</string>
+    <string name="app_name">Your App Name</string>
+    <string name="select_class_prompt">请选择班级</string>
+    <string name="back">返回</string>
+    <string name="score_analysis">分数分析</string>
+    <string name="class_info">班级信息</string>
+    <string name="select_class">选择班级</string>
+    <string name="basic_statistics">基础统计</string>
+    <string name="score_distribution">分数段分布</string>
+</resources>

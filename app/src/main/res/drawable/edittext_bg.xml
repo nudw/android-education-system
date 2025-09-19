@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFFFFF" />
+    <stroke android:width="1dp" android:color="#EEEEEE" />
+    <corners android:radius="8dp" />
+</shape>
+<!--    这个 XML 文件定义了一个具有以下特性的矩形形状资源：-->
+
+<!--    内部填充颜色为白色。-->
+<!--    边框宽度为 1dp，颜色为浅灰色。-->
+<!--    圆角半径为 8dp。-->
+<!--    这种形状资源通常用于 Android 应用中定义按钮、卡片或其他 UI 元素的背景-->

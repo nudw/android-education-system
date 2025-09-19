@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="12dp">
+
+    <!-- Top 部分 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:id="@+id/tv_section_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0-60分"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary" />
+
+        <TextView
+            android:id="@+id/tv_section_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0人 (0.0%)"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary"
+            android:textAlignment="textEnd" />
+    </LinearLayout>
+
+    <!-- 进度条背景 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:background="#E0E0E0">
+
+        <!-- 动态进度条 -->
+        <View
+            android:id="@+id/v_section_progress"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@color/section_color_1"
+            android:layout_weight="0" />
+    </LinearLayout>
+</LinearLayout>
