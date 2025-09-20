@@ -69,8 +69,8 @@ public class ScoreStatisticsActivity extends AppCompatActivity {
     private String teacherRole; // 教师角色
 
     // 百度OCR接口密钥（需替换为实际申请的密钥）
-    private static final String API_KEY = "KuWPTg96jPuh1QcSj6zZ3Kuh";
-    private static final String SECRET_KEY = "RNaz9D3osWiMfSI7mwwlIDrr8XclpBql";
+    private static final String API_KEY = "";
+    private static final String SECRET_KEY = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
